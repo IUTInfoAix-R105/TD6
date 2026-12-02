@@ -281,7 +281,8 @@
           "tags": [
             "imbrication",
             "anti-jointure",
-            "différence"
+            "différence",
+            "not-exists"
           ],
           "sameAs": null
         },
@@ -456,7 +457,8 @@
           "tags": [
             "imbrication",
             "anti-jointure",
-            "différence"
+            "différence",
+            "not-exists"
           ],
           "sameAs": null
         },
@@ -477,7 +479,8 @@
           "tags": [
             "imbrication",
             "anti-jointure",
-            "différence"
+            "différence",
+            "not-exists"
           ],
           "sameAs": null
         },
@@ -496,7 +499,8 @@
           "hashOrdered": null,
           "difficulty": 3,
           "tags": [
-            "jointure"
+            "jointure",
+            "exists"
           ],
           "sameAs": null
         },
@@ -515,6 +519,7 @@
           "hashOrdered": null,
           "difficulty": 2,
           "tags": [
+            "jointure",
             "intersection",
             "imbrication",
             "semi-jointure",
@@ -548,7 +553,7 @@
           "type": "question",
           "id": "q26",
           "num": "26",
-          "statement": "Quels sont les numéros, noms et salaires des pilotes domiciliés dans les mêmes villes que les pilotes nommés Martin tout en ayant un salaire supérieur à eux ?",
+          "statement": "Quels sont les numéros, noms et salaires des pilotes dont le salaire est strictement supérieur à celui d'au moins un pilote nommé Martin habitant la même ville qu'eux (un pilote nommé Martin pouvant lui-même faire partie du résultat) ?",
           "expectedCols": 3,
           "expectedRows": 1,
           "expectedLabel": "3 attributs, 1 tuple",
@@ -559,7 +564,8 @@
           "hashOrdered": null,
           "difficulty": 3,
           "tags": [
-            "jointure"
+            "jointure",
+            "exists"
           ],
           "sameAs": null
         },
@@ -580,7 +586,8 @@
           "tags": [
             "imbrication",
             "calcul-vertical",
-            "extrémum"
+            "extrémum",
+            "not-exists"
           ],
           "sameAs": null
         },
@@ -588,7 +595,7 @@
           "type": "question",
           "id": "q28",
           "num": "28",
-          "statement": "Donnez le nombre de vols effectués par les pilotes ayant les plus petits salaires.",
+          "statement": "Donnez le nombre de vols effectués par les pilotes ayant le plus petit salaire.",
           "expectedCols": 1,
           "expectedRows": 1,
           "expectedLabel": "1 attribut, 1 tuple",
