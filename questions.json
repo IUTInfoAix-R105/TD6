@@ -82,11 +82,11 @@
           "num": "4",
           "statement": "Quels sont les noms des pilotes domiciliés à Paris ayant un salaire d'au moins 5000 ?",
           "expectedCols": 1,
-          "expectedRows": 2,
-          "expectedLabel": "1 attribut, 2 tuples",
+          "expectedRows": 3,
+          "expectedLabel": "1 attribut, 3 tuples",
           "orderSensitive": false,
           "hashesSorted": [
-            "1927554c467aa52638577e8d14e338720269341deaea8c1ab3563747485fa963"
+            "ca3ede6d1c7a3be9e1687764e3e36ca19b0985aef5d017c34a995000ed4e609b"
           ],
           "hashOrdered": null,
           "difficulty": 1,
@@ -121,11 +121,11 @@
           "num": "6",
           "statement": "Donnez la liste des vols au départ de Nice allant à Paris à partir de 18 heures.",
           "expectedCols": 7,
-          "expectedRows": 2,
-          "expectedLabel": "7 attributs, 2 tuples",
+          "expectedRows": 3,
+          "expectedLabel": "7 attributs, 3 tuples",
           "orderSensitive": false,
           "hashesSorted": [
-            "539788294a2e94e2caacab177313bb51cdd830ce7c4f736f8d572d71458c25be"
+            "47b13ff070bb98c981aa85501aed19f495ca51773d1f8151215ea2fda32220e1"
           ],
           "hashOrdered": null,
           "difficulty": 1,
@@ -163,7 +163,7 @@
           "expectedLabel": "1 attribut, 1 tuple",
           "orderSensitive": false,
           "hashesSorted": [
-            "a5af15e73a1d0305845e4215cdee0afac3bf11bc01c410bfadb52de6a5fc8924"
+            "cc4a41e1f14d1f4d7b2d073777f30a52060e9c274afa91b11d4e2a632578c651"
           ],
           "hashOrdered": null,
           "difficulty": 1,
@@ -270,11 +270,11 @@
           "num": "13",
           "statement": "Quels sont les numéros des pilotes qui ne sont pas en service ?",
           "expectedCols": 1,
-          "expectedRows": 2,
-          "expectedLabel": "1 attribut, 2 tuples",
+          "expectedRows": 3,
+          "expectedLabel": "1 attribut, 3 tuples",
           "orderSensitive": false,
           "hashesSorted": [
-            "042ca577ccdd105d8aaa0b5303187c659374f202858bcb96fc263b2a02bdc033"
+            "8f5b647de566ca4fd42c73c4d2fe5dc3c5ee7448ec3a48142cee577414a15784"
           ],
           "hashOrdered": null,
           "difficulty": 2,
@@ -380,11 +380,11 @@
           "num": "18",
           "statement": "Quels sont les horaires de départ des vols partant des villes d'arrivée des vols au départ de Paris ?",
           "expectedCols": 1,
-          "expectedRows": 7,
-          "expectedLabel": "1 attribut, 7 tuples",
+          "expectedRows": 8,
+          "expectedLabel": "1 attribut, 8 tuples",
           "orderSensitive": false,
           "hashesSorted": [
-            "0f93c2f044cc6db0301adcdcf46d41851ba16a16d59c5fe3ffd69ec4ca74c137"
+            "948629f6aafeb9d50468ab5f63f80121a2f74933dfc1ad80ed8a8495e5780354"
           ],
           "hashOrdered": null,
           "difficulty": 3,
@@ -402,11 +402,11 @@
           "num": "19",
           "statement": "Quels sont les numéros et noms des pilotes habitant dans les mêmes villes que les pilotes nommés Martin (ces derniers exclus) ?",
           "expectedCols": 2,
-          "expectedRows": 3,
-          "expectedLabel": "2 attributs, 3 tuples",
+          "expectedRows": 4,
+          "expectedLabel": "2 attributs, 4 tuples",
           "orderSensitive": false,
           "hashesSorted": [
-            "cd8119ccd4515b86790020df292fe8e25fe0e403abe9cb9be8afb4818d632420"
+            "63955cfc22eb804aa375ec7faf7b3b77a344c6d9e694c0cfb6ca64375318f14c"
           ],
           "hashOrdered": null,
           "difficulty": 3,
@@ -468,11 +468,11 @@
           "num": "22",
           "statement": "Quels sont les noms des pilotes n'effectuant pas de vol au départ de Lyon ?",
           "expectedCols": 1,
-          "expectedRows": 6,
-          "expectedLabel": "1 attribut, 6 tuples",
+          "expectedRows": 7,
+          "expectedLabel": "1 attribut, 7 tuples",
           "orderSensitive": false,
           "hashesSorted": [
-            "b3f01d12c4ab60e67f0a254f489d24744ee04808a06b991d0a873a8c09064f3d"
+            "e6af6c2c9afaf6f07939ec110557cc0271eb615c9a4ee67bdc7a3fbceec43edf"
           ],
           "hashOrdered": null,
           "difficulty": 2,
