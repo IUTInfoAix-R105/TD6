@@ -27,8 +27,8 @@ CREATE TABLE Vol (
     numAv       INTEGER NOT NULL,
     villeDep    VARCHAR(20) NOT NULL,
     villeArr    VARCHAR(20) NOT NULL,
-    heureDep    TIME NOT NULL,
-    heureArr    TIME NOT NULL,
+    heureDep    DATE NOT NULL,
+    heureArr    DATE NOT NULL,
     CONSTRAINT pk_Vol PRIMARY KEY (numVol),
     CONSTRAINT fk_Vol_Pilote FOREIGN KEY (numPil) REFERENCES Pilote(numPil),
     CONSTRAINT fk_Vol_Avion  FOREIGN KEY (numAv)  REFERENCES Avion(numAv)
